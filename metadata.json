@@ -1,0 +1,6 @@
+{
+  "name": "Dhanlakshmi Financial Consulting",
+  "description": "Sovereign Navy & Gold financial advisory platform featuring Axis Max Life investment plan comparisons, advisor recruitment onboarding, and a live client advisory assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

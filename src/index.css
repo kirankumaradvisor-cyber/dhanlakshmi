@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #091E32;
+  --color-navy-900: #0F3557;
+  --color-navy-800: #164670;
+  --color-navy-700: #1F5A8E;
+  --color-navy-100: #E6EEF5;
+
+  --color-gold-600: #9A722E;
+  --color-gold-500: #B38A42;
+  --color-gold-400: #C9A45C;
+  --color-gold-100: #F7F1E3;
+
+  --color-gold: #B38A42;
+  --color-gold-light: #F7F1E3;
+  --color-gold-bright: #C9A45C;
+  --color-success: #1E5631;
+  --color-on-success: #FFFFFF;
+
+  --color-ivory: #F9F8F5;
+  --color-ink: #13202E;
+  --color-muted: #52606D;
+  --color-line: #DDE3EA;
+
+  --color-light-primary: #0F3557;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #091E32;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #52606D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E6EEF5;
+  --color-light-on-secondary-container: #0F3557;
+  --color-light-tertiary: #7A581E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #F7F1E3;
+  --color-light-on-tertiary-container: #13202E;
+  --color-light-surface: #F9F8F5;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-low: #F4F5F7;
+  --color-light-surface-container: #E6EEF5;
+  --color-light-surface-container-high: #DDE3EA;
+  --color-light-on-surface: #13202E;
+  --color-light-on-surface-variant: #52606D;
+  --color-light-outline-variant: #DDE3EA;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-sans: "Raleway", system-ui, sans-serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advisor Recruitment &amp; Onboarding — Dhanlakshmi Financial Consulting</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8d62f6ca514867b3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#B38A42',
+        'gold-light': '#F7F1E3',
+        'gold-bright': '#C9A45C',
+        'success': '#1E5631',
+        'on-success': '#FFFFFF',
+        'light-primary': '#0F3557',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#091E32',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#52606D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6EEF5',
+        'light-on-secondary-container': '#0F3557',
+        'light-tertiary': '#7A581E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F7F1E3',
+        'light-on-tertiary-container': '#13202E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F8F5',
+        'light-on-background': '#13202E',
+        'light-surface': '#F9F8F5',
+        'light-surface-dim': '#E8E6E0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F5F7',
+        'light-surface-container': '#E6EEF5',
+        'light-surface-container-high': '#DDE3EA',
+        'light-surface-container-highest': '#D0D8E2',
+        'light-on-surface': '#13202E',
+        'light-surface-variant': '#E6EEF5',
+        'light-on-surface-variant': '#52606D',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#DDE3EA',
+        'light-inverse-surface': '#091E32',
+        'light-inverse-on-surface': '#F9F8F5',
+        'light-inverse-primary': '#C9A45C',
+        'dark-primary': '#C9A45C',
+        'dark-on-primary': '#091E32',
+        'dark-primary-container': '#164670',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#B8C7D9',
+        'dark-on-secondary': '#091E32',
+        'dark-secondary-container': '#1F5A8E',
+        'dark-on-secondary-container': '#E6EEF5',
+        'dark-tertiary': '#E2C07D',
+        'dark-on-tertiary': '#2A1C05',
+        'dark-tertiary-container': '#4D360E',
+        'dark-on-tertiary-container': '#F7F1E3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091E32',
+        'dark-on-background': '#F9F8F5',
+        'dark-surface': '#091E32',
+        'dark-surface-dim': '#071625',
+        'dark-surface-bright': '#164670',
+        'dark-surface-container-lowest': '#06121F',
+        'dark-surface-container-low': '#0F3557',
+        'dark-surface-container': '#164670',
+        'dark-surface-container-high': '#1F5A8E',
+        'dark-surface-container-highest': '#286CA8',
+        'dark-on-surface': '#F9F8F5',
+        'dark-surface-variant': '#164670',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#264B6E',
+        'dark-inverse-surface': '#F9F8F5',
+        'dark-inverse-on-surface': '#091E32',
+        'dark-inverse-primary': '#0F3557',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Gold Accent Strip -->
+    <div class="bg-light-primary-container text-gold-light text-xs py-2 px-6 border-b border-gold/30">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Securing Today. Empowering Tomorrow.</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-gold-bright">Advisory &amp; Recruitment Desk: <a href="tel:+919274727538" class="underline hover:text-light-on-primary">+91 92747 27538</a> · Mon–Sat 9:00–19:00</span>
+      </div>
+    </div>
+
+    <!-- Header (Shell Parity with Sovereign Navy & Gold) -->
+    <header class="bg-light-surface-bright border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-3 sm:gap-6">
+        <a href="../concept-navy-gold/DhanlakshmiNavyGold.html" class="flex items-center gap-2.5 sm:gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWg0B9F496oUzH60L9HPVbUti0-7izKJKLHXnL5_eCq_Fzwqfi6JSKCtd2fNx6ybOYlElSlp_dGHCIrHryujruoLAtfQBc9C0vQFramDZNUZ459R00_aHfe5x1Gx7s2oBh8rKEHiX27JhrXY_YyDKP2Et5cdXmWDjOlxHPAlkxsZpju_eVw8O-jdV4tkI8uMHQIVQapajQkCDYlKIPZ8idEtSVZ3wG1m5MY9_48aWsMBrvhlLHjLAQaH0" alt="Dhanlakshmi Financial Consulting Logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded DEFAULT object-cover border border-gold/40 shadow-sm shrink-0" data-stitch-original-src="d97d6ac69393073f===../../uploads/dfc-581f49.jpg">
+          <div>
+            <div data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary leading-tight">Dhanlakshmi</div>
+            <div data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary hidden sm:block">Financial Consulting</div>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="../investment-plans/InvestmentPlansComparison.html" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">Investment Plans</a>
+          <a href="../concept-navy-gold/DhanlakshmiNavyGold.html#clients" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">Who We Serve</a>
+          <a href="#partner-tracks" data-design-text-token="title-md" class="font-title text-title-md text-light-primary font-semibold border-b-2 border-gold pb-1">Advisor Recruitment</a>
+          <a href="#apply" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">Apply</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../advisory-assessment/ClientAdvisoryAssessment.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex px-4 py-2.5 rounded border border-light-primary text-light-primary hover:bg-light-secondary-container transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Client Assessment</span>
+          </a>
+          <a href="#apply" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex px-3.5 sm:px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors shadow-sm shrink-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Navy Hero Band -->
+      <section class="bg-light-primary text-light-on-primary py-14 border-b border-gold/30">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-gold-bright">Advisor Recruitment &amp; Partner Onboarding</span>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-balance">
+              <span data-design-text-token="display-lg">Build a Respected <span class="text-gold-bright">Advisory Practice</span> With Full Support.</span>
+            </h1>
+            <p class="font-body text-body-lg text-light-secondary-container max-w-2xl text-pretty">
+              <span data-design-text-token="body-lg">Whether you are a retired bank officer, mutual fund distributor, working professional, homemaker, or accountant, Dhanlakshmi Financial Consulting equips you with licensing mentorship, institutional product illustrations, and recurring renewal income.</span>
+            </p>
+          </div>
+          <div class="lg:col-span-4 rounded-md bg-light-primary-container/80 border border-gold/30 p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-light-on-primary/15 pb-3">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-gold-bright">Partner Benefits</span>
+              <span class="material-symbols-outlined text-gold-bright" aria-hidden="true">workspace_premium</span>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-base text-gold-bright" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Guided IRDAI &amp; carrier onboarding</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-base text-gold-bright" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Upfront + multi-year renewal trail</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-base text-gold-bright" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Dedicated client proposal desk</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive 5-Persona Partner Track Selector -->
+      <section id="partner-tracks" class="max-w-7xl mx-auto px-6 py-14">
+        <div class="mb-8">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary">5 Dedicated Partner Profiles</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-primary mt-1">Select Your Background to See Your Track</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left 5 Columns: 5 Selectable Personas -->
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <button type="button" data-persona="banker" class="persona-btn text-left rounded-md border border-light-primary bg-light-secondary-container p-4 flex items-center justify-between gap-3 transition-colors">
+              <div>
+                <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Retired Bank Employees</div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Senior Fellowship · Relationship Advisory</div>
+              </div>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <button type="button" data-persona="mfd" class="persona-btn text-left rounded-md border border-light-outline-variant bg-light-surface-bright p-4 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors">
+              <div>
+                <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Mutual Fund Distributors</div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dual-Product Desk · Fixed-Yield + ULIPs</div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <button type="button" data-persona="professional" class="persona-btn text-left rounded-md border border-light-outline-variant bg-light-surface-bright p-4 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors">
+              <div>
+                <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Working Professionals</div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Flexible Practice · Weekend &amp; Evening Support</div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <button type="button" data-persona="homemaker" class="persona-btn text-left rounded-md border border-light-outline-variant bg-light-surface-bright p-4 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors">
+              <div>
+                <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Homemakers</div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Guided Launchpad · Independent Home Practice</div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <button type="button" data-persona="accountant" class="persona-btn text-left rounded-md border border-light-outline-variant bg-light-surface-bright p-4 flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors">
+              <div>
+                <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Accountants &amp; Tax Practitioners</div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tax-Led Advisory · Business &amp; Key-Person</div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+
+          <!-- Right 7 Columns: Active Persona Playbook Card -->
+          <div class="lg:col-span-7 bg-light-surface-bright rounded-md border border-light-outline-variant p-8 shadow-sm flex flex-col gap-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-light-outline-variant pb-4">
+              <span id="p-badge" data-design-text-token="mono-md" class="font-mono text-mono-md px-3 py-1 rounded-full bg-gold-light text-light-tertiary">TRACK 01 · SENIOR FELLOWSHIP</span>
+              <span id="p-schedule" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">FLEXIBLE SCHEDULE</span>
+            </div>
+
+            <div>
+              <h3 id="p-title" class="font-headline text-headline-lg text-light-primary">
+                <span data-design-text-token="headline-lg">Retired Bank Employees</span>
+              </h3>
+              <p id="p-desc" class="font-body text-body-lg text-light-on-surface-variant mt-2 text-pretty">
+                <span data-design-text-token="body-lg">Leverage decades of depositor trust and branch relationships to guide retirees and families into sovereign-backed guaranteed income endowments and lifelong annuity ladders.</span>
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded bg-light-surface p-4 border border-light-outline-variant">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary">Primary Products You Offer</span>
+                <p id="p-products" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-1">Guaranteed Endowments, Deferred Annuities, Term Return of Premium</p>
+              </div>
+              <div class="rounded bg-light-surface p-4 border border-light-outline-variant">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary">Back-Office Support Provided</span>
+                <p id="p-support" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-1">Joint client calls, custom IRR illustrations, and full paperwork handling</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#apply" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply for This Partner Track</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Step Onboarding Process -->
+      <section class="bg-light-surface-bright border-t border-b border-light-outline-variant py-14">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary">How Onboarding Works</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-primary mt-1">From Application to Active Practice in 3 Steps</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="rounded-md bg-light-surface border border-light-outline-variant p-6">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary">STEP 01</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary mt-2">Briefing &amp; Track Fit</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-2">A 30-minute call with our founding desk to align your background with the right client segments and commission structure.</p>
+            </div>
+            <div class="rounded-md bg-light-surface border border-light-outline-variant p-6">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary">STEP 02</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary mt-2">Licensing &amp; Product Mastery</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-2">Guided exam prep, carrier empanelment, and hands-on training on endowment IRRs, ULIPs, and Key-Person structures.</p>
+            </div>
+            <div class="rounded-md bg-light-surface border border-light-outline-variant p-6">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary">STEP 03</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary mt-2">Joint Closures &amp; Trail Income</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-2">Our illustration desk prepares custom client decks while you build recurring renewal income across every policy issued.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Advisor Application Form -->
+      <section id="apply" class="max-w-4xl mx-auto px-6 py-14">
+        <div class="bg-light-surface-bright rounded-md border border-light-outline-variant p-8 shadow-sm">
+          <div class="text-center mb-8">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-tertiary">Partner Application</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-primary mt-1">Apply to Join Dhanlakshmi Financial Consulting</h2>
+          </div>
+
+          <form id="recruit-form" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Full Name</span>
+              <input type="text" required placeholder="Sunita Deshmukh" class="rounded border-light-outline-variant px-4 py-2.5 font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Phone / WhatsApp</span>
+              <input type="tel" required placeholder="+91 98200 00000" class="rounded border-light-outline-variant px-4 py-2.5 font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Email Address</span>
+              <input type="email" required placeholder="name@email.com" class="rounded border-light-outline-variant px-4 py-2.5 font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Your Current Background</span>
+              <select id="recruit-bg" class="rounded border-light-outline-variant px-4 py-2.5 font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                <option value="banker">Retired Bank Employee</option>
+                <option value="mfd">Mutual Fund Distributor</option>
+                <option value="professional">Working Professional</option>
+                <option value="homemaker">Homemaker</option>
+                <option value="accountant">Accountant / Tax Practitioner</option>
+              </select>
+            </label>
+
+            <div class="md:col-span-2 pt-2 flex flex-col items-center gap-3">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors shadow-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Advisor Application</span>
+              </button>
+              <span id="recruit-status" data-design-text-token="body-md" class="font-body text-body-md text-success hidden">
+                Application received! Our partner onboarding lead will contact you within 24 hours.
+              </span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-light-primary-container text-light-secondary-container py-8 px-6 border-t border-gold/30">
+      <div class="max-w-7xl mx-auto flex flex-col gap-5">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWg0B9F496oUzH60L9HPVbUti0-7izKJKLHXnL5_eCq_Fzwqfi6JSKCtd2fNx6ybOYlElSlp_dGHCIrHryujruoLAtfQBc9C0vQFramDZNUZ459R00_aHfe5x1Gx7s2oBh8rKEHiX27JhrXY_YyDKP2Et5cdXmWDjOlxHPAlkxsZpju_eVw8O-jdV4tkI8uMHQIVQapajQkCDYlKIPZ8idEtSVZ3wG1m5MY9_48aWsMBrvhlLHjLAQaH0" alt="Dhanlakshmi Financial Consulting Logo" class="w-9 h-9 rounded object-cover" data-stitch-original-src="d97d6ac69393073f===../../uploads/dfc-581f49.jpg">
+            <span data-design-text-token="body-md" class="font-body text-body-md"><strong>Dhanlakshmi Financial Consulting</strong> · Ahmedabad · <a href="tel:+919274727538" class="font-mono text-gold-bright hover:underline">+91 92747 27538</a></span>
+          </div>
+          <div class="flex gap-6">
+            <a href="../investment-plans/InvestmentPlansComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg hover:text-gold-bright">Plans</a>
+            <a href="../concept-navy-gold/DhanlakshmiNavyGold.html#clients" data-design-text-token="label-lg" class="font-label text-label-lg hover:text-gold-bright">Clients</a>
+            <a href="#partner-tracks" data-design-text-token="label-lg" class="font-label text-label-lg hover:text-gold-bright">Recruitment</a>
+          </div>
+        </div>
+        <div class="pt-4 border-t border-gold/20">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-secondary-container/80">
+            <strong>Agency Code: MAX15866G · Ahmedabad</strong> · <strong>IRDAI Statutory Disclosure:</strong> Insurance is the subject matter of solicitation. Advisor onboarding, training, and licensing follow IRDAI IC-38 / POSP regulatory guidelines. <strong>Beware of Spurious Phone Calls:</strong> IRDAI does not involve in selling policies or collecting fees via unauthorized calls.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const personas = {
+        banker: {
+          badge: "TRACK 01 · SENIOR FELLOWSHIP",
+          schedule: "FLEXIBLE SCHEDULE",
+          title: "Retired Bank Employees",
+          desc: "Leverage decades of depositor trust and branch relationships to guide retirees and families into sovereign-backed guaranteed income endowments and lifelong annuity ladders.",
+          products: "Guaranteed Endowments, Deferred Annuities, Term Return of Premium",
+          support: "Joint client calls, custom IRR illustrations, and full paperwork handling"
+        },
+        mfd: {
+          badge: "TRACK 02 · DUAL-PRODUCT DESK",
+          schedule: "PORTFOLIO EXPANSION",
+          title: "Mutual Fund Distributors",
+          desc: "Increase wallet share with your existing SIP clients by adding tax-exempt ULIPs, capital-protected endowments, and family protection layers.",
+          products: "Low-Load Index ULIPs, Guaranteed Income Plans, Term Protection",
+          support: "Side-by-side MF vs. Insurance tax comparisons and underwriting desk"
+        },
+        professional: {
+          badge: "TRACK 03 · FLEXIBLE PRACTICE",
+          schedule: "PART-TIME / WEEKEND",
+          title: "Working Professionals",
+          desc: "Build a structured secondary income stream advising colleagues and peers on tax-saving wealth plans without leaving your primary career.",
+          products: "Tax-Shield ULIPs, Endowment Ladders, Family Term Cover",
+          support: "Automated proposal decks, evening mentoring, and zero admin overhead"
+        },
+        homemaker: {
+          badge: "TRACK 04 · GUIDED LAUNCHPAD",
+          schedule: "SELF-PACED FROM HOME",
+          title: "Homemakers",
+          desc: "Launch an independent, respected financial advisory career from home with step-by-step licensing training and family-network playbooks.",
+          products: "Child Education Endowments, Guaranteed Income Plans, Women's Cover",
+          support: "1-on-1 licensing coaching, starter client scripts, and senior co-selling"
+        },
+        accountant: {
+          badge: "TRACK 05 · TAX-LED ADVISORY",
+          schedule: "HIGH-TICKET CORPORATE",
+          title: "Accountants & Tax Practitioners",
+          desc: "Turn seasonal tax-filing conversations into year-round Key-Person business shields, partnership buy-sell reserves, and promoter wealth plans.",
+          products: "Key-Person Insurance, Corporate Surplus Reserves, Executive ULIPs",
+          support: "Tax-deductibility documentation, corporate structuring briefs, and priority underwriting"
+        }
+      };
+
+      const pBadge = document.getElementById("p-badge");
+      const pSchedule = document.getElementById("p-schedule");
+      const pTitle = document.getElementById("p-title").querySelector("span");
+      const pDesc = document.getElementById("p-desc").querySelector("span");
+      const pProducts = document.getElementById("p-products");
+      const pSupport = document.getElementById("p-support");
+      const bgSelect = document.getElementById("recruit-bg");
+
+      document.querySelectorAll(".persona-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.getAttribute("data-persona");
+          const data = personas[key];
+          if (!data) return;
+
+          document.querySelectorAll(".persona-btn").forEach((b) => {
+            b.classList.remove("border-light-primary", "bg-light-secondary-container");
+            b.classList.add("border-light-outline-variant", "bg-light-surface-bright");
+          });
+          btn.classList.remove("border-light-outline-variant", "bg-light-surface-bright");
+          btn.classList.add("border-light-primary", "bg-light-secondary-container");
+
+          pBadge.textContent = data.badge;
+          pSchedule.textContent = data.schedule;
+          pTitle.textContent = data.title;
+          pDesc.textContent = data.desc;
+          pProducts.textContent = data.products;
+          pSupport.textContent = data.support;
+          if (bgSelect) bgSelect.value = key;
+        });
+      });
+
+      document.getElementById("recruit-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.getElementById("recruit-status").classList.remove("hidden");
+      });
+    })();
+  </script>
+
+
+</body></html>
